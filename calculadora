@@ -1,0 +1,24 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc;
+
+namespace MVCMovie.Controllers
+{
+    public class CalculadoraController : Controller
+    {
+        // GET: /Calculadora/
+        public string Index()
+        {
+            return "Bem-vindo à Calculadora!";
+        }
+
+        // GET: /Calculadora/Soma?n1=10&n2=5
+        public string Soma(int n1, int n2)
+        {
+            int resultado = n1 + n2;
+            return $"O resultado da soma de {n1} + {n2} é: {resultado}";
+        }
+    }
+}
