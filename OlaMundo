@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc;
+
+namespace MvcMovie.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+        //GET: /OlaMundo/
+        public string Index()
+        {
+            return "Essa é minha ação padrão...";
+        }
+
+        //GET: /OlaMundo/Welcome
+        public string Welcome(string nome, int nroDeVezes = 1)
+        {
+            //return "Essa é a ação Welcome... (que é um método também)";
+
+            //return "Nome: " + nome + ", Número de vezes: " + nroDeVezes;
+
+            //form simplificada
+            return $"Nome: {nome}, Número de vezes: {nroDeVezes}";
+
+        }
+    }
+}
